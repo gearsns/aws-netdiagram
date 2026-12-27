@@ -1,0 +1,14 @@
+bk/
+node_modules
+playwright-report/
+dist
+test-results/
+blob-report/
+cdk.out/
+cdk.context.json
+*.tsbuildinfo
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
